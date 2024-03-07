@@ -8,7 +8,7 @@ Roadmap
 5. Plan out moves of other pages.
 
 Open Questions
-Do we need the rest of the files under android/app/src/main/res?
-What is fastlane?
-What's BUCK?
-Do we need android/app/src/main/ic_launcher-playstore.png?
+* Do we need the rest of the files under android/app/src/main/res?
+* What is fastlane?
+* What's BUCK?
+* Do we need android/app/src/main/ic_launcher-playstore.png?
