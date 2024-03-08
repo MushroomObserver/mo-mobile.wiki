@@ -8,7 +8,6 @@ Roadmap
 5. Plan out moves of other pages.
 
 Open Questions
-* Do we need the rest of the files under android/app/src/main/res?
-* What is fastlane?
-* What's BUCK?
-* Do we need android/app/src/main/ic_launcher-playstore.png?
+* What is fastlane? Fastlane (https://docs.fastlane.tools/) is a tool for automating app build and upload to app stores.
+* What's BUCK?  Seems to be an out of date build accelerator from Facebook.  Has been replaced with Buck2.  Seems less compelling than fastlane.
+* Do we need android/app/src/main/ic_launcher-playstore.png? I think so...?
