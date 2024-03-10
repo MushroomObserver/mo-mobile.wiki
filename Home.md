@@ -17,3 +17,4 @@ Open Questions
 * The settings in the previous `gradle` file, what do they mean?
 * What is flow, and its config stuff?
   * Noticing that there are a few files in `node_modules` that were having build conflicts until the `.flowconfig` from prev project was added
+* What is the connector? (padding the HomeTabs bit to it)
